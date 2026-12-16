@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Bland Ad API](#bland-ad-api) | `/v2/bland/ad` | 1 | One Bland ad. query is the full /til-solu/ URL from search. Prices stay in ISK. |
-| [Bland Search API](#bland-search-api) | `/v2/bland/search` | 1 | Classified ads on bland.is. query is a keyword such as iphone, or a full search URL. page starts at 1. Prices stay in ISK. |
+| [Bland Ad API](#bland-ad-api) | `/v2/bland/ad` | 100 | One Bland ad. query is the full /til-solu/ URL from search. Prices stay in ISK. |
+| [Bland Search API](#bland-search-api) | `/v2/bland/search` | 100 | Classified ads on bland.is. query is a keyword such as iphone, or a full search URL. page starts at 1. Prices stay in ISK. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 One Bland ad. query is the full /til-solu/ URL from search. Prices stay in ISK.
 
-`GET | POST https://api.piloterr.com/v2/bland/ad` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bland/ad` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -153,7 +153,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Classified ads on bland.is. query is a keyword such as iphone, or a full search URL. page starts at 1. Prices stay in ISK.
 
-`GET | POST https://api.piloterr.com/v2/bland/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bland/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -317,7 +317,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/bland/ad` **1**, `/v2/bland/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/bland/ad` **100**, `/v2/bland/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Bland API return?
 
